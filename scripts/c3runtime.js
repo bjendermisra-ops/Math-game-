@@ -2587,12 +2587,41 @@ null===J?((J=document.createElement("canvas")).setAttribute("id","confetti-canva
 (Math.random()*(D-B)+B|0)):N=t.length+B:D&&(N=t.length+D);for(;t.length<N;)t.push(a({},E,I));m=!0;n=!1;d();z&&window.setTimeout(e,z)}function e(){m=!1}confetti$$module$str$scripts$project$scriptsInEvents.start=c;confetti$$module$str$scripts$project$scriptsInEvents.stop=e;confetti$$module$str$scripts$project$scriptsInEvents.toggle=function(){m?m=!1:c()};confetti$$module$str$scripts$project$scriptsInEvents.pause=function(){n=!0};confetti$$module$str$scripts$project$scriptsInEvents.resume=b;confetti$$module$str$scripts$project$scriptsInEvents.togglePause=
 function(){n?b():n=!0};confetti$$module$str$scripts$project$scriptsInEvents.isPaused=function(){return n};confetti$$module$str$scripts$project$scriptsInEvents.remove=function(){stop();n=!1;t=[]};confetti$$module$str$scripts$project$scriptsInEvents.isRunning=function(){return m};var g=window.requestAnimationFrame||window.webkitRequestAnimationFrame||window.mozRequestAnimationFrame||window.oRequestAnimationFrame||window.msRequestAnimationFrame,k="rgba(30,144,255, rgba(107,142,35, rgba(255,215,0, rgba(255,192,203, rgba(106,90,205, rgba(173,216,230, rgba(238,130,238, rgba(152,251,152, rgba(70,130,180, rgba(244,164,96, rgba(210,105,30, rgba(220,20,60,".split(" "),
 m=!1,n=!1,q=Date.now(),t=[],x=0,w=null}();
-const scriptsInEvents$$module$str$scripts$project$scriptsInEvents={async Game_Event9_Act1(a,b){function d(w){var z=["Add","Sub","Div","Mul"];switch(z[Math.round((z.length-1)*Math.random())]){case "Add":g(w);break;case "Sub":k(w);break;case "Div":m(w);break;case "Mul":n(w)}}function c(){var w=["+","-","x","\u00f7"];var z=[];switch(q){case 1:z[0]="+";z[1]="+";break;case 2:z[0]="-";z[1]="-";break;case 3:z[0]="\u00f7";z[1]="\u00f7";break;case 4:z[0]="x";z[1]="x";break;case 5:z[0]=w[Math.round((w.length-
-1)*Math.random())],z[1]=w[Math.round((w.length-1)*Math.random())]}var B=1+Math.round(9*Math.random());do var D=1+Math.round(9*Math.random());while(D>B);do var E=1+Math.round(9*Math.random());while(E>D);w=0;0==Math.floor(2*Math.random())?("+"==z[0]?w=B+D:"-"==z[0]?w=B-D:"x"==z[0]?w=B*D:"\u00f7"==z[0]&&(w=B/D),"+"==z[1]?w+=E:"-"==z[1]?w-=E:"x"==z[1]?w*=E:"\u00f7"==z[1]&&(w/=E),z="("+B+" "+z[0]+" "+D+") "+z[1]+" "+E+" =?"):("+"==z[1]?w=D+E:"-"==z[1]?w=D-E:"x"==z[1]?w=D*E:"\u00f7"==z[1]&&(w=D/E),"+"==
-z[0]?w=B+w:"-"==z[0]?w=B-w:"x"==z[0]?w*=B:"\u00f7"==z[0]&&(w=B/w),z=B+" "+z[0]+" ("+D+" "+z[1]+" "+E+") =?");if(8E3<w||0>w)c();else{for(B=0;2>B;B++){do D=w+Math.floor(11*Math.random());while(D==w);Number.isInteger(D)?x.push(D.toString()):x.push(D.toFixed(2))}Number.isInteger(w)||(w=w.toFixed(2));t={q:z,a:w}}}function e(){var w=["+","-","x","\u00f7"];var z=[];switch(q){case 1:z[0]="+";z[1]="+";break;case 2:z[0]="-";z[1]="-";break;case 3:z[0]="\u00f7";z[1]="\u00f7";break;case 4:z[0]="x";z[1]="x";break;
-case 5:z[0]=w[Math.round((w.length-1)*Math.random())],z[1]=w[Math.round((w.length-1)*Math.random())]}var B=10+Math.round(90*Math.random());do var D=10+Math.round(90*Math.random());while(D>B);do var E=10+Math.round(90*Math.random());while(E>D);w=0;0==Math.floor(2*Math.random())?("+"==z[0]?w=B+D:"-"==z[0]?w=B-D:"x"==z[0]?w=B*D:"\u00f7"==z[0]&&(w=B/D),"+"==z[1]?w+=E:"-"==z[1]?w-=E:"x"==z[1]?w*=E:"\u00f7"==z[1]&&(w/=E),z="("+B+" "+z[0]+" "+D+") "+z[1]+" "+E+" =?"):("+"==z[1]?w=D+E:"-"==z[1]?w=D-E:"x"==
-z[1]?w=D*E:"\u00f7"==z[1]&&(w=D/E),"+"==z[0]?w=B+w:"-"==z[0]?w=B-w:"x"==z[0]?w*=B:"\u00f7"==z[0]&&(w=B/w),z=B+" "+z[0]+" ("+D+" "+z[1]+" "+E+") =?");if(8E3<w||0>w)e();else{for(B=0;2>B;B++){do D=w+Math.floor(11*Math.random());while(D==w);Number.isInteger(D)?x.push(D.toString()):x.push(D.toFixed(2))}Number.isInteger(w)||(w=w.toFixed(2));t={q:z,a:w}}}function g(w){var z=1+Math.round(w*Math.random()),B=1+Math.round(w*Math.random()),D=z+B;z=z+" + "+B+" = ?";for(B=0;2>B;B++){do var E=1+Math.round(w*Math.random());
-while(E==D);x.push(E.toString())}t={q:z,a:D}}function k(w){do{var z=1+Math.round(w*Math.random());var B=1+Math.round(w*Math.random())}while(z<B);var D=z-B;z=z+" - "+B+" = ?";for(B=0;2>B;B++){do var E=1+Math.round(w*Math.random());while(E==D);x.push(E.toString())}t={q:z,a:D}}function m(w){do{var z=1+Math.round(w*Math.random());var B=1+Math.round(w*Math.random())}while(!Number.isInteger(z/B));var D=z/B;z=z+" \u00f7 "+B+" = ?";for(B=0;2>B;B++){do var E=1+Math.round(w*Math.random());while(E==D);x.push(E.toString())}t=
-{q:z,a:D}}function n(w){var z=1+Math.round(w*Math.random()),B=1+Math.round(w*Math.random()),D=z*B;z=z+" x "+B+" = ?";for(B=0;2>B;B++){do var E=1+Math.round(w*w*Math.random());while(E==D);x.push(E.toString())}t={q:z,a:D}}var q=a.globalVars.level,t=null,x=[];switch(a.globalVars.difficulty){case "easy":switch(q){case 1:g(9);break;case 2:k(9);break;case 3:m(9);break;case 4:n(9);break;case 5:d(9)}break;case "medium":switch(q){case 1:g(49);break;case 2:k(49);break;case 3:m(49);break;case 4:n(49);break;
-case 5:d(49)}break;case "hard":c();break;case "veryhard":e()}a.globalVars.answer=t.a;a.objects.qTxt.getFirstInstance().text=t.q;b=a.objects.answerTxt.getAllInstances();x.push(a.globalVars.answer);x=function(w){for(var z=w.length-1;0<z;z--){var B=Math.floor(Math.random()*(z+1)),D=w[z];w[z]=w[B];w[B]=D}return w}(x);for(a=0;a<b.length;a++)b[a].text=x[a]},async Game_Event10_Act3(a,b){confetti$$module$str$scripts$project$scriptsInEvents.start()},async Game_Event38_Act1(a,b){confetti$$module$str$scripts$project$scriptsInEvents.remove()}};
+const scriptsInEvents$$module$str$scripts$project$scriptsInEvents={async Game_Event9_Act1(a,b){
+ const difficulty=a.globalVars.difficulty,level=Math.max(1,Math.min(5,Number(a.globalVars.level)||1));
+ const symbols=['+','-','÷','x'];
+ const rnd=(lo,hi)=>lo+Math.floor(Math.random()*(hi-lo+1));
+ const op=()=>level===5?symbols[rnd(0,3)]:symbols[level-1];
+ const calc=(x,o,y)=>o==='+'?x+y:o==='-'?x-y:o==='x'?x*y:x/y;
+ const fmt=x=>Number.isInteger(x)?String(x):x.toFixed(2);
+ let q='',result=0,found=false;
+ const hard=difficulty==='hard'||difficulty==='veryhard';
+ const max=difficulty==='medium'?50:difficulty==='veryhard'?100:10;
+ for(let attempts=0;attempts<128&&!found;attempts++){
+  let o=op(),p=op(),x=rnd(1,max),y=rnd(1,max),z=rnd(1,max);
+  if(hard&&level===3){y=rnd(1,Math.min(5,max));z=rnd(1,Math.max(1,Math.floor(max/y)));x=y*z*rnd(1,Math.max(1,Math.floor(max/(y*z))));}
+  if(o==='÷'&&!hard){y=rnd(1,Math.min(max,10));x=y*rnd(1,Math.max(1,Math.floor(max/y)));}
+  if(o==='-'&&x<y)[x,y]=[y,x];
+  if(!hard){result=calc(x,o,y);q=x+' '+o+' '+y+' = ?';}
+  else if(rnd(0,1)===0){result=calc(calc(x,o,y),p,z);q='('+x+' '+o+' '+y+') '+p+' '+z+' = ?';}
+  else{result=calc(x,o,calc(y,p,z));q=x+' '+o+' ('+y+' '+p+' '+z+') = ?';}
+  found=Number.isFinite(result)&&result>=0&&result<=8000&&Math.abs(result*100-Math.round(result*100))<1e-6;
+ }
+ if(!found){let o=op();if(o==='÷'){q=hard?'(24 ÷ 4) ÷ 2 = ?':'12 ÷ 3 = ?';result=hard?3:4;}
+ else if(o==='-'){q=hard?'(12 - 4) - 2 = ?':'9 - 4 = ?';result=hard?6:5;}
+ else if(o==='x'){q=hard?'(5 x 4) x 2 = ?':'5 x 4 = ?';result=hard?40:20;}
+ else{q=hard?'(12 + 4) + 2 = ?':'9 + 4 = ?';result=hard?18:13;}}
+ // Round once, and always show exactly one correct answer.
+ const value=Math.round(result*100)/100,answer=fmt(value),options=[answer];
+ for(let i=1;options.length<3;i++){
+   const delta=i%2===0?-Math.ceil(i/2):Math.ceil(i/2);
+   const candidate=value+delta;
+   if(candidate>=0&&!options.includes(fmt(candidate)))options.push(fmt(candidate));
+ }
+ for(let i=options.length-1;i>0;i--){const j=rnd(0,i);[options[i],options[j]]=[options[j],options[i]];}
+ a.globalVars.answer=answer;
+ const question=a.objects.qTxt.getFirstInstance();if(question)question.text=q;
+ const labels=a.objects.answerTxt.getAllInstances();for(let i=0;i<Math.min(labels.length,options.length);i++)labels[i].text=options[i];
+},
+async Game_Event10_Act3(a,b){confetti$$module$str$scripts$project$scriptsInEvents.start()},async Game_Event38_Act1(a,b){confetti$$module$str$scripts$project$scriptsInEvents.remove()}};
 self.C3.ScriptsInEvents=scriptsInEvents$$module$str$scripts$project$scriptsInEvents;var module$str$scripts$project$scriptsInEvents={};var module$str$__c3root__={};
